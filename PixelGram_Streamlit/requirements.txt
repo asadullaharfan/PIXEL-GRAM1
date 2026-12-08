@@ -1,0 +1,6 @@
+
+streamlit
+firebase-admin
+requests
+Pillow
+streamlit-javascript
